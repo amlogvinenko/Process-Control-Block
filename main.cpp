@@ -48,7 +48,7 @@ int main() {
     bool removed = list.remove(9);
     if (!removed) cout << "Процесс не найден.\n";
 
-    // --- Финальный вывод ---
+    // финальный вывод
     cout << "\nФинальный список:\n";
     list.printList();
 
